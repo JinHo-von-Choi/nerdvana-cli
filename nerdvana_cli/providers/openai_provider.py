@@ -33,7 +33,7 @@ _EFFORT_WITH_TOOLS_NOTE = (
 
 # MiniMax models the CLI ships so the model picker still lists them when the
 # MiniMax API is unreachable or its response omits the current models.
-_MINIMAX_KNOWN_MODELS = ("MiniMax-M3.1-Flash-Preview", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2")
+_MINIMAX_KNOWN_MODELS = ("MiniMax-M4", "MiniMax-M3.1-Flash-Preview", "MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2")
 
 
 def is_official_openai(config: ProviderConfig) -> bool:
@@ -223,7 +223,7 @@ class OpenAIProvider:
 
         For MiniMax the response is merged with the models the CLI ships, so
         an unreachable API or a response that omits the current models still
-        yields ``MiniMax-M3.1-Flash-Preview`` in the picker. For every other
+        yields ``MiniMax-M4`` in the picker. For every other
         provider a failed request raises, so the caller can say why.
         """
         from nerdvana_cli.providers.base import ModelInfo

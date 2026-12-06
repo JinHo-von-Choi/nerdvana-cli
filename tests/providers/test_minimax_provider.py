@@ -49,7 +49,7 @@ class TestMiniMaxProvider:
         assert "minimaxi" in url
 
     def test_minimax_default_model(self) -> None:
-        assert DEFAULT_MODELS[ProviderName.MINIMAX] == "MiniMax-M3.1-Flash-Preview"
+        assert DEFAULT_MODELS[ProviderName.MINIMAX] == "MiniMax-M4"
 
     def test_minimax_default_model_not_empty(self) -> None:
         model = DEFAULT_MODELS[ProviderName.MINIMAX]
@@ -107,7 +107,7 @@ class TestMiniMaxListModels:
 
         ids = [m.id for m in models]
         assert all(isinstance(m, ModelInfo) for m in models)
-        assert "MiniMax-M3.1-Flash-Preview" in ids
+        assert "MiniMax-M4" in ids
         assert {"MiniMax-M3", "MiniMax-M2.7", "MiniMax-M2"} <= set(ids)
         assert ids == sorted(ids)
 
@@ -126,7 +126,7 @@ class TestMiniMaxListModels:
             models = await provider.list_models()
 
         ids = [m.id for m in models]
-        assert "MiniMax-M3.1-Flash-Preview" in ids
+        assert "MiniMax-M4" in ids
         assert ids.count("MiniMax-M2") == 1
         assert ids == sorted(ids)
 
