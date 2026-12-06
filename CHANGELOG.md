@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/
 
 ## [Unreleased]
 
+### Changed
+
+- The `minimax` provider's default model is now `MiniMax-M4` (was `MiniMax-M3.1-Flash-Preview`). Its rate card ($0.80 input, $3.10 output, $0.05 cached input per 1M tokens) and 1,000,000 token context window are included, and the model picker lists it when the MiniMax API is unreachable.
+
 ## [1.11.1] - 2026-10-22
 
 ### Changed
